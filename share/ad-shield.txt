@@ -443,6 +443,7 @@ fairacorn.pro
 fairalley.biz
 fairbonnet.com
 fairpatch.com
+fairpiano.com
 falconcave.com
 falcondrizzle.mobi
 famousrabbit.com
@@ -530,6 +531,7 @@ goshoverfeed.com
 goshsmarten.com
 goshupward.com
 gracefulbucket.com
+gracefulfield.com
 gracefulmeadow.biz
 gracefulmouse.com
 gracefulpony.info
