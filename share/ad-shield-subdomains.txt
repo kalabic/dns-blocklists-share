@@ -18,11 +18,13 @@ oil.buddyhold.com
 curl.buffalospruce.com
 silk.capablefinch.com
 farm.capablescarf.me
+suv.carefulorchid.com
 flat.cavemoss.me
 lox.charminglotus.com
 drug.cinchwrap.com
 cow.clothfarm.com
 lid.colorfulcandle.info
+pine.cometbamboo.com
 fax.creekwillow.com
 lid.efficientsugar.com
 safe.excitedcanoe.com
@@ -97,5 +99,6 @@ bog.vividcheese.com
 bump.vividcoast.biz
 farm.vividcoast.me
 flu.warmflag.me
+veto.warmflag.pro
 sand.youngbanjo.com
 case.youngcrayon.me
