@@ -54,6 +54,8 @@ ahagrandson.com
 airyfalcon.info
 airygarden.com
 airyorchid.com
+airypotato.me
+airypotato.org
 airyturtle.me
 alarmeddrag.com
 alderdesk.site
@@ -834,6 +836,7 @@ mantaalder.org
 mantabreeze.biz
 mantavalley.me
 maplecoral.com
+marblemoon.info
 marblemoss.info
 marigoldgarden.biz
 marlowdocs.website
@@ -1184,6 +1187,8 @@ solidjersey.org
 solidkettle.com
 solidmeadow.biz
 solidmeadow.org
+solidvalley.me
+solidvalley.pro
 solisnote.study
 soreferret.com
 spaceaster.com
@@ -1361,6 +1366,7 @@ wallabyhusky.com
 walrustrail.com
 walrusviolet.com
 warmbird.mobi
+warmcoyote.com
 warmflag.me
 warmflag.pro
 warmiris.com
