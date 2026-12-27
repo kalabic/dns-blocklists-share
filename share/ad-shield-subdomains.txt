@@ -10,6 +10,8 @@ bog.adorableplate.me
 fat.adorableplate.pro
 pile.adorablewillow.pro
 loader.agreementdaily.com
+jazz.airypotato.me
+disk.airypotato.org
 bin.airyturtle.me
 edge.alertkayak.com
 kick.alivequail.com
@@ -129,6 +131,7 @@ cake.livelyalmond.com
 gift.llamabamboo.pro
 jump.luckycactus.pro
 lox.mantaalder.org
+bug.marblemoon.info
 flat.marblemoss.info
 jazz.mercurymouth.com
 hoof.metalplain.me
@@ -191,6 +194,8 @@ kick.softpasta.com
 bend.solidbead.biz
 yin.solidbead.info
 deed.solidjersey.org
+bog.solidvalley.me
+bob.solidvalley.pro
 lay.sparksunset.org
 cope.specialflame.me
 cash.specialflame.mobi
@@ -229,6 +234,7 @@ luck.violetwood.me
 bog.vividcheese.com
 bump.vividcoast.biz
 farm.vividcoast.me
+coal.warmcoyote.com
 flu.warmflag.me
 veto.warmflag.pro
 cook.warmiris.com
