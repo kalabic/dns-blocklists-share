@@ -74,6 +74,8 @@ step.carefulmeadow.mobi
 suv.carefulorchid.com
 quit.caringcafe.info
 gown.caringcereal.com
+dash.caringpearl.com
+oil.casuallotus.com
 term.caveheath.pro
 flat.cavemoss.me
 fen.certainblouse.com
@@ -126,6 +128,7 @@ rust.fancyriver.me
 fog.fernheath.me
 taro.ferretocean.com
 pop.festiveglove.pro
+term.finebagel.com
 tool.finecereal.com
 hoof.finerecord.mobi
 mom.finerecord.org
@@ -155,6 +158,7 @@ fork.greatcello.com
 fort.greatroad.me
 coal.greatroad.pro
 vol.handyalloy.info
+help.handybonsai.com
 fit.handysphere.info
 seal.happydonut.org
 fuel.healthyoyster.pro
@@ -245,6 +249,7 @@ bog.reliablecherry.com
 oil.reliablehelmet.com
 fund.reliableraven.pro
 kit.robustoval.com
+chow.robustspice.mobi
 mom.robustwillow.org
 coil.rosespark.info
 chow.salmonearth.com
@@ -270,6 +275,7 @@ yin.solidbead.info
 deed.solidjersey.org
 bog.solidvalley.me
 bob.solidvalley.pro
+lady.sparksea.info
 lay.sparksunset.org
 cope.specialflame.me
 cash.specialflame.mobi
