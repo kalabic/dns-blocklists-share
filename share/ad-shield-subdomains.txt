@@ -5,6 +5,7 @@ luck.abletomato.com
 pine.acornbreeze.mobi
 seal.acornharbor.me
 curl.acornorchid.com
+lady.adorablebagel.com
 rim.adorablecheese.org
 oil.adorableflag.com
 pear.adorablemitten.pro
@@ -66,6 +67,7 @@ fax.carefulbasket.mobi
 perp.carefulmeadow.info
 step.carefulmeadow.mobi
 suv.carefulorchid.com
+quit.caringcafe.info
 gown.caringcereal.com
 term.caveheath.pro
 flat.cavemoss.me
@@ -131,6 +133,7 @@ hose.glitterpumps.com
 dime.gloriouscarpet.com
 harp.gloriouscookie.pro
 lava.gloriousdenim.pro
+hoof.gloriousfarm.com
 hawk.glowingcrayon.com
 perp.gracefulfield.com
 tuba.gracefulsail.me
@@ -197,6 +200,7 @@ tool.owltulip.com
 fold.oystergrass.pro
 lamp.parrotclover.com
 safe.parrotflame.com
+hope.parrotthunder.mobi
 dash.peacefulcandy.me
 loaf.peacefulcandy.org
 draw.peacefulfrost.com
@@ -216,6 +220,7 @@ lift.positivemarble.me
 pear.quickangle.me
 perp.quickflax.com
 www.quiet-beggar.site
+cake.quietlotus.info
 tomb.rabbitplant.com
 pile.rabbitpond.mobi
 bob.raccoonrain.com
