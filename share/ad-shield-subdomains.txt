@@ -17,6 +17,7 @@ gown.airymanta.com
 jazz.airypotato.me
 disk.airypotato.org
 bin.airyturtle.me
+pine.alertdish.com
 edge.alertkayak.com
 bar.alertpearl.com
 kick.alivequail.com
@@ -53,11 +54,14 @@ tomb.balancedrose.com
 lift.beetleflower.info
 coal.bestborder.biz
 word.besteagle.info
+dash.betterbrass.mobi
 tusk.biscuitmamas.com
 lift.bisonpond.mobi
 role.bisonrainstorm.com
 bell.bloomrock.info
 fen.bluebellpath.com
+pop.boldbanjo.info
+edge.boldbanjo.pro
 perp.boldbird.info
 coil.bonsaidrizzle.info
 safe.bouncyhoney.mobi
@@ -263,6 +267,7 @@ tool.positiveankle.com
 jazz.positivebirch.com
 bug.positivebonnet.info
 tail.positivebonnet.org
+help.positivebucket.info
 hope.positivehill.org
 lift.positivemarble.me
 cash.possumcloud.pro
