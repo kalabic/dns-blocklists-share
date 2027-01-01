@@ -297,6 +297,7 @@ word.shinybead.info
 pile.shinybloom.me
 taro.shinybook.mobi
 help.shinydawn.com
+alb.shinyfish.me
 taro.simpleflax.com
 tool.slothmeadow.org
 smog.smoothangle.com
